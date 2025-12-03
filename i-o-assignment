@@ -1,0 +1,12 @@
+What is I/O in Node.js?
+
+I/O means Input/Output — reading/writing files, network requests, database calls, etc.
+Node.js uses non-blocking asynchronous operations, meaning it does not wait for a task to finish.
+It continues running other code while I/O happens in the background (event loop).
+
+
+This Node.js program is a simple command-line tool that uses built-in modules (fs and path) to read and write files.
+ It accepts terminal arguments using process.argv and supports two modes: read (default) and write. When run in read mode, 
+ it reads a file and prints its content. In write mode, it writes user-provided text into a file. The code includes full error handling for missing files,
+  missing arguments, and permission errors. It demonstrates how Node.js handles I/O using asynchronous operations.
+
